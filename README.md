@@ -1,4 +1,4 @@
-<!-- updated: 2026-12-28 01:00 UTC -->
+<!-- updated: 2026-12-28 08:02 UTC -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/highfrog/highfrog/main/assets/hero-dark.svg?v=425c4d20">
